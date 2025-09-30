@@ -1,0 +1,40 @@
+# The title of your site
+title: WAPPAC Competition
+
+# A short description of your site
+description: "Official website for the WavePiston Passive Control (WAPPAC) Competition."
+
+# The URL of your site
+url: https://emg-mu.github.io/test_web_page.github.io
+
+# --- CRITICAL FIX ---
+# Instead of 'theme:', we use 'remote_theme:' to be explicit
+remote_theme: just-the-docs/just-the-docs
+
+# --- CRITICAL FIX ---
+# Add the plugins section to activate the remote theme plugin
+plugins:
+  - jekyll-remote-theme
+
+# Tell the theme to use our data file for navigation
+just_the_docs:
+  nav:
+    yml: /_data/navigation.yml
+
+# Tell Jekyll to treat the _docs folder as a collection
+collections:
+  docs:
+    output: true
+    permalink: /docs/:name
+
+# Set default Front Matter for all pages in the _docs collection
+defaults:
+  - scope:
+      path: ""
+      type: "docs"
+    values:
+      layout: "default"
+
+# Aux links (optional, in the top right)
+aux_links:
+  WAPPAC on GitHub: https://github.com/emg-mu/test_web_page.github.io

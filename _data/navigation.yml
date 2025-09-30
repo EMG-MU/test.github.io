@@ -1,0 +1,13 @@
+- title: Home
+  url: /
+- title: Competition Info
+  url: /docs/competition-info
+  children:
+    - title: Rules & Scoring
+      url: /docs/rules-scoring
+    - title: Timeline & Deadlines
+      url: /docs/timeline-deadlines
+- title: Getting Started
+  url: /docs/getting-started
+- title: Submission
+  url: /docs/submission
